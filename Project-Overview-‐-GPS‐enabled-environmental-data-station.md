@@ -35,4 +35,4 @@ The repository for the example server will be hosted at [Server Repo](https://gi
 Robert Eichinger (bitsbytesbikes)
 
 # Schedule Page
-[Schedule Page](https://github.com/users/bitsbytesbikes/projects/1)
+[Schedule Page](https://github.com/users/bitsbytesbikes/projects/1/views/1?groupedBy%5BcolumnId%5D=69037586)
