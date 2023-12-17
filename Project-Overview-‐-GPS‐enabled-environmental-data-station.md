@@ -25,6 +25,9 @@ The initial Yocto setup from the previous assignment will be used as a basis for
 # New Content
 Content not previously covered by the course will be a kernel module interfacing to an external hardware via I²C in the form of the humidity and temperature sensor as well as the communication via UART to the GPS sensor. Additionally, packaging of Python into the Yocto build will be new material.
 
+# Shared Material
+None
+
 # Source Code Organization
 
 The main repository incl. the Yocto build will be hosted at [Main Repo](https://github.com/cu-ecen-aeld/final-project-bitsbytesbikes)
