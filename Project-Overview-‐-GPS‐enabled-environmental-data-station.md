@@ -2,6 +2,8 @@
 
 For public services like weather prediction or storm warnings a large network of independent weather stations is required. The project aims to create a solution for easily deployable weather monitoring stations that in addition to measured environmental data like temperature, barometric pressure and humidity also send their current location to an web service in the internet. Based on the accumulated weather data this service can then display the data for the different environmental data stations on a map or can predict weather or special weather events for certain for certain locations or regions (outside the scope of this project). 
 
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-bitsbytesbikes/blob/main/images/Untitled-2023-12-14-1957.png?raw=true)
+
 # Hardware Platform
 The weather stations will be based on a [Raspberry Pi 4 - Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/).
 
