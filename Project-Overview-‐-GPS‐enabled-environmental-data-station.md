@@ -18,6 +18,8 @@ For sensors will be used:
 In addition to the already discussed projects like Yocto and the Linux kernel the following open source project will be used:
 - The [Python](https://www.python.org/) programming language from collecting the data on the board and transmitting it to the server
 - In addition to Python, the [Flask framework](https://flask.palletsprojects.com/en/3.0.x/) for receiving the data on the server and displaying a website to the user ( will only be implemented exemplary )
+- For displaying the map Leaflet was used as a Javascript mapping library [Leaflet](https://leafletjs.com/index.html)
+- The map data and images displayed by Leaflet are provided by [OpenStreetMap](https://www.openstreetmap.org/)
 
 # Previously Discussed Content
 The initial Yocto setup from the previous assignment will be used as a basis for the project. In addition, the implemented kernel modules will serve as an example for the kernel module(s) implemented in the final assignment.
