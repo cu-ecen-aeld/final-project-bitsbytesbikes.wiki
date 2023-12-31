@@ -43,3 +43,6 @@ Robert Eichinger (bitsbytesbikes)
 
 # Schedule Page
 [Schedule Page](https://github.com/users/bitsbytesbikes/projects/1/views/1?groupedBy%5BcolumnId%5D=69037586)
+
+# Student Video Demo
+[Roberts Final Video Page](https://github.com/cu-ecen-aeld/final-project-bitsbytesbikes/wiki/Robert's-Final-Project-Video)
